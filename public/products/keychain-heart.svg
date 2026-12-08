@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="shine" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<ellipse cx="300" cy="530" rx="190" ry="26" fill="#000" opacity=".12" filter="url(#soft)"/>
+<circle cx="300" cy="95" r="42" fill="none" stroke="#b8bfcc" stroke-width="14"/>
+     <rect x="290" y="130" width="20" height="50" rx="8" fill="#b8bfcc"/>
+     <path d="M300 470 C120 360 110 240 180 200 C240 165 290 200 300 230 C310 200 360 165 420 200 C490 240 480 360 300 470Z" fill="#ff4f7b" stroke="#cd1d49" stroke-width="6"/>
+     <path d="M300 470 C120 360 110 240 180 200 C240 165 290 200 300 230 C310 200 360 165 420 200 C490 240 480 360 300 470Z" fill="url(#shine)"/>
+     <circle cx="260" cy="300" r="16" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="263.2" cy="301.6" r="8" fill="#111"/><circle cx="265.6" cy="298.4" r="2.4" fill="#fff"/><circle cx="340" cy="300" r="16" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="343.2" cy="301.6" r="8" fill="#111"/><circle cx="345.6" cy="298.4" r="2.4" fill="#fff"/>
+     <path d="M285 340 q15 14 30 0" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

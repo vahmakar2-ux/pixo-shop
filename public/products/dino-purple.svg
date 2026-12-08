@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="shine" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<ellipse cx="300" cy="530" rx="190" ry="26" fill="#000" opacity=".12" filter="url(#soft)"/>
+<path d="M140 420 C60 430 40 380 90 370 C150 360 180 360 220 330 Z" fill="#9b6bff" stroke="#6939cd" stroke-width="5"/>
+     <path d="M220 300 l20 -40 l20 40z" fill="#ffd34d" stroke="#c9a21f" stroke-width="3"/><path d="M258 279.132516187559 l20 -40 l20 40z" fill="#ffd34d" stroke="#c9a21f" stroke-width="3"/><path d="M296 270.0156817116575 l20 -40 l20 40z" fill="#ffd34d" stroke="#c9a21f" stroke-width="3"/><path d="M334 277.78325998855007 l20 -40 l20 40z" fill="#ffd34d" stroke="#c9a21f" stroke-width="3"/><path d="M372 298.0612647079432 l20 -40 l20 40z" fill="#ffd34d" stroke="#c9a21f" stroke-width="3"/>
+     <ellipse cx="300" cy="370" rx="130" ry="95" fill="#9b6bff" stroke="#6939cd" stroke-width="5"/>
+     <ellipse cx="310" cy="395" rx="75" ry="55" fill="#cd9dff"/>
+     <rect x="220" y="430" width="50" height="80" rx="20" fill="#9b6bff" stroke="#6939cd" stroke-width="5"/>
+     <rect x="330" y="430" width="50" height="80" rx="20" fill="#9b6bff" stroke="#6939cd" stroke-width="5"/>
+     <path d="M360 300 C370 200 400 150 460 150 C530 150 545 220 510 250 C480 275 430 260 420 330 Z" fill="#9b6bff" stroke="#6939cd" stroke-width="5"/>
+     <circle cx="465" cy="195" r="18" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="468.6" cy="196.8" r="9" fill="#111"/><circle cx="471.3" cy="193.2" r="2.6999999999999997" fill="#fff"/>
+     <path d="M480 240 q20 0 32 -14" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round"/>
+     <path d="M395 330 l30 10 M400 350 l28 14" stroke="#6939cd" stroke-width="10" stroke-linecap="round"/>
+     <ellipse cx="300" cy="370" rx="130" ry="95" fill="url(#shine)"/>
+</svg>
